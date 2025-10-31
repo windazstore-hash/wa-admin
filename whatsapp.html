@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Hubungi CS Linda</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; font-family: 'Inter', sans-serif; }
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: url('https://i.pinimg.com/736x/d1/69/e6/d169e6f31cc2acbf7519c9bf20337e20.jpg') no-repeat center center/cover;
+      background-size: cover;
+    }
+    .panel {
+      background: rgba(0,0,0,0.7);
+      padding: 40px 30px;
+      border-radius: 15px;
+      color: #fff;
+      text-align: center;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+      width: 320px;
+    }
+    h2 { margin-bottom: 15px; font-weight: 600; }
+    .profile-img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+      border: 3px solid #25d366;
+    }
+    button {
+      width: 100%;
+      padding: 15px;
+      border: none;
+      border-radius: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      background: #25d366;
+      color: #fff;
+      font-size: 16px;
+      transition: 0.2s;
+    }
+    button:hover { background: #128c7e; }
+  </style>
+</head>
+<body>
+  <div class="panel">
+    <img src="https://i.pinimg.com/736x/25/83/8c/25838cb8dbe3e57e5a22b2129e2dc4a1.jpg" alt="CS Linda" class="profile-img">
+    <h2>Hubungi CS Linda</h2>
+    <button id="goBtn">Hubungi WA</button>
+  </div>
+
+  <script>
+    document.getElementById('goBtn').onclick = () => {
+      const number = '639856395534'; // ganti dengan nomor WA kamu
+      const waUrl = 'https://wa.me/' + number + '?text=Halo%20Linda,%20saya%20ingin%20bergabung%20di%20EVORABID77';
+      window.location.href = waUrl;
+    };
+  </script>
+</body>
+</html>
